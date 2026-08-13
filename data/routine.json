@@ -1,0 +1,196 @@
+{
+  "room209": [
+    {
+      "day": "Saturday",
+      "slots": [
+        {
+          "text": "HUM 395",
+          "time": "09:00-09:50"
+        },
+        {
+          "text": "NCE 301",
+          "time": "10:00-10:50"
+        },
+        {
+          "text": "NCE 305 (RS)\nNCE 305 (WS)",
+          "time": "11:00-11:50"
+        },
+        {
+          "text": "NCE 303 (MT)",
+          "time": "12:00-12:50"
+        }
+      ]
+    },
+    {
+      "day": "Sunday",
+      "slots": [
+        {
+          "text": "NCE 203 (RS)",
+          "time": "08:00-08:50"
+        },
+        {
+          "text": "HUM 395",
+          "time": "09:00-09:50"
+        },
+        {
+          "text": "NCE 303 (WS)",
+          "time": "10:00-10:50"
+        },
+        {
+          "text": "PHY 307",
+          "time": "11:00-11:50"
+        },
+        {
+          "text": "NCE 305 (WS)",
+          "time": "12:00-12:50"
+        },
+        {
+          "text": "NCE 214 (Lab)",
+          "time": "02:00-04:50"
+        }
+      ]
+    },
+    {
+      "day": "Monday",
+      "slots": [
+        {
+          "text": "NCE 305 (RS)",
+          "time": "08:00-08:50"
+        },
+        {
+          "text": "NCE 303 (MT)\nNCE 303 (WS)",
+          "time": "09:00-09:50"
+        },
+        {
+          "text": "NCE 301",
+          "time": "10:00-10:50"
+        },
+        {
+          "text": "PHY 307",
+          "time": "11:00-11:50"
+        },
+        {
+          "text": "MATH 217",
+          "time": "12:00-12:50"
+        },
+        {
+          "text": "NCE 310 (Lab) — SI/MH",
+          "time": "02:00-04:50"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "slots": [
+        {
+          "text": "PHY 307",
+          "time": "09:00-09:50"
+        },
+        {
+          "text": "NCE 303 (MT)\nNCE 303 (WS)",
+          "time": "10:00-10:50"
+        },
+        {
+          "text": "NCE 208 (Lab)",
+          "time": "02:00-04:50"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "slots": [
+        {
+          "text": "HUM 395",
+          "time": "08:00-08:50"
+        },
+        {
+          "text": "NCE 305 (WS)",
+          "time": "09:00-09:50"
+        },
+        {
+          "text": "NCE 301",
+          "time": "10:00-10:50"
+        },
+        {
+          "text": "NCE 305 (RS)",
+          "time": "11:00-11:50"
+        },
+        {
+          "text": "NCE 302 (Lab) — SAA/MAK",
+          "time": "02:00-04:50"
+        }
+      ]
+    }
+  ],
+  "room210": [
+    {
+      "day": "Saturday",
+      "slots": [
+        {
+          "text": "EEE 155",
+          "time": "09:00-09:50"
+        },
+        {
+          "text": "NCE 101 (SI)",
+          "time": "10:00-10:50"
+        },
+        {
+          "text": "NCE 205 (SI)\nNCE 205 (MH)",
+          "time": "12:00-12:50"
+        }
+      ]
+    },
+    {
+      "day": "Sunday",
+      "slots": [
+        {
+          "text": "NCE 201 (SI)\nNCE 201 (AY)",
+          "time": "09:00-09:50"
+        },
+        {
+          "text": "NCE 205 (MH)",
+          "time": "11:00-11:50"
+        }
+      ]
+    },
+    {
+      "day": "Monday",
+      "slots": [
+        {
+          "text": "NCE 205 (SI)",
+          "time": "08:00-08:50"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "slots": [
+        {
+          "text": "NCE 205 (SI)",
+          "time": "08:00-08:50"
+        },
+        {
+          "text": "MATH 217",
+          "time": "09:00-09:50"
+        },
+        {
+          "text": "NCE 201 (AY)",
+          "time": "11:00-11:50"
+        },
+        {
+          "text": "NCE 201 (SI)\nNCE 205 (MH)",
+          "time": "12:00-12:50"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "slots": [
+        {
+          "text": "NCE 201 (AY)",
+          "time": "10:00-10:50"
+        }
+      ]
+    }
+  ]
+}
